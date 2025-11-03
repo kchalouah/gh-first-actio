@@ -9,3 +9,11 @@ jobs:
         run: echo "Hello World!"
       - name: Afficher un message de fin
         run: echo "Done - Bye"
+      - name: Afficher la date courant
+        run: date
+      - name: Messages multiples
+        run: |
+         echo "Premier message"
+         echo "Deuxième message"
+
+
